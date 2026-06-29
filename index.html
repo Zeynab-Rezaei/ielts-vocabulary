@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>🌸 Cute Flashcards 🌸</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    
+    <!-- ===== هدر با دکمه‌های جدید ===== -->
+    <div class="header">
+      <h1>🌸 Cute Flashcards 🌸</h1>
+      <p id="headerSubtitle">✨ یه یونیت انتخاب کن تا شروع کنیم ✨</p>
+      
+      <!-- نوار ابزار بالا -->
+      <div class="top-toolbar">
+        <button class="tool-btn" id="searchBtn" title="جستجو">
+          <span class="tool-icon">🔍</span>
+          <span class="tool-text">جستجو</span>
+        </button>
+        <button class="tool-btn" id="statsBtn" title="آمار">
+          <span class="tool-icon">📊</span>
+          <span class="tool-text">آمار</span>
+        </button>
+        <button class="tool-btn" id="hardListBtn" title="کلمات سخت">
+          <span class="tool-icon">⭐</span>
+          <span class="tool-text">سخت‌ها</span>
+        </button>
+        <button class="tool-btn" id="themeBtn" title="تغییر تم">
+          <span class="tool-icon" id="themeIcon">🌙</span>
+          <span class="tool-text" id="themeText">تاریک</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- ===== صفحه یونیت‌ها ===== -->
+    <div class="units-view" id="unitsView">
+      <div class="units-grid" id="unitsGrid"></div>
+    </div>
+
+    <!-- ===== صفحه فلش‌کارت‌ها ===== -->
+    <div class="cards-view hidden" id="cardsView">
+      <button class="back-btn" id="backBtn">⬅️ برگشت به لیست یونیت‌ها</button>
+      
+      <div class="current-unit-title">
+        <h2 id="currentUnitTitle"></h2>
+        <p id="currentUnitInfo"></p>
+        <!-- نوار پیشرفت -->
+        <div class="progress-bar-container">
+          <div class="progress-bar" id="progressBar"></div>
+          <span class="progress-text" id="progressText">0%</span>
+        </div>
+      </div>
+      
+      <div class="cards-grid" id="cardsGrid"></div>
+      
+      <div class="controls">
+        <button class="nav-btn" id="prevBtn">⬅️ قبلی</button>
+        <span class="page-info" id="pageInfo">صفحه ۱ از ۱</span>
+        <button class="nav-btn" id="nextBtn">بعدی ➡️</button>
+        <button class="nav-btn shuffle-btn" id="shuffleBtn">🎲 قاطی کن</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== مودال جستجو ===== -->
+  <div class="modal hidden" id="searchModal">
+    <div class="modal-content">
+      <button class="modal-close" id="closeSearch">✖️</button>
+      <h2 class="modal-title">🔍 جستجوی کلمات</h2>
+      <input type="text" class="search-input" id="searchInput" placeholder="کلمه انگلیسی یا فارسی را وارد کنید...">
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <!-- ===== مودال آمار ===== -->
+  <div class="modal hidden" id="statsModal">
+    <div class="modal-content">
+      <button class="modal-close" id="closeStats">✖️</button>
+      <h2 class="modal-title">📊 آمار یادگیری</h2>
+      <div class="stats-grid" id="statsGrid"></div>
+      <div class="stats-total" id="statsTotal"></div>
+    </div>
+  </div>
+
+  <!-- ===== مودال کلمات سخت ===== -->
+  <div class="modal hidden" id="hardListModal">
+    <div class="modal-content">
+      <button class="modal-close" id="closeHardList">✖️</button>
+      <h2 class="modal-title">⭐ کلمات سخت من</h2>
+      <div class="hard-list" id="hardListContent"></div>
+    </div>
+  </div>
+
+  <script src="words.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
